@@ -1,4 +1,4 @@
-# CertiFlow — Pragati Skills Mission
+# CertiFlow-Skilling-Certificate-Issuance-Platform
 
 CertiFlow is an event-driven certificate approval and issuance platform for the Pragati Skills Mission. It supports spreadsheet uploads, district and state approval workflows, quality scrutiny, PDF certificate generation, WhatsApp delivery stand-in, and public certificate verification.
 
