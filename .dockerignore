@@ -1,0 +1,10 @@
+node_modules
+*.log
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+*.md
+src/**/*.test.ts
+src/**/*.spec.ts
+src/**/*.test.js

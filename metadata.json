@@ -1,0 +1,6 @@
+{
+  "name": "CertiFlow — Pragati Skills Mission",
+  "description": "Event-driven skilling certificate approval, PDF issuance, WhatsApp delivery, and public verification platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
