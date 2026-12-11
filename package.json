@@ -57,7 +57,7 @@
     "c8": "^9.1.0",
     "chai": "^5.0.0",
     "supertest": "^7.0.0",
-    "esbuild": "^0.25.0",
+    "esbuild": "^0.28.1",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.21.0",
     "typescript": "^7.0.2"
